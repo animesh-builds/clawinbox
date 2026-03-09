@@ -1,0 +1,52 @@
+{
+  "name": "Jane Doe",
+  "title": "Senior Software Engineer",
+  "email": "jane.doe@example.com",
+  "phone": "+1-555-000-0000",
+  "location": "San Francisco, CA",
+  "linkedin": "https://linkedin.com/in/janedoe",
+  "github": "https://github.com/janedoe",
+  "website": "https://janedoe.dev",
+  "summary": "Experienced software engineer with a focus on building scalable backend systems and developer tooling.",
+  "skills": ["TypeScript", "Node.js", "Python", "PostgreSQL", "Docker", "AWS"],
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "title": "Senior Software Engineer",
+      "startDate": "2021-06",
+      "endDate": null,
+      "location": "San Francisco, CA",
+      "highlights": [
+        "Led migration of monolith to microservices, reducing deploy time by 40%",
+        "Mentored a team of 4 junior engineers"
+      ]
+    },
+    {
+      "company": "Widgets Inc",
+      "title": "Software Engineer",
+      "startDate": "2018-08",
+      "endDate": "2021-05",
+      "location": "New York, NY",
+      "highlights": [
+        "Built internal CLI tooling used by 50+ engineers",
+        "Improved test coverage from 30% to 85%"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "B.S. Computer Science",
+      "graduationYear": 2018
+    }
+  ],
+  "targetRoles": ["Staff Engineer", "Engineering Manager"],
+  "targetIndustries": ["Developer Tools", "Infrastructure", "Fintech"],
+  "preferredLocations": ["Remote", "San Francisco, CA"],
+  "openToRelocation": false,
+  "salaryExpectation": {
+    "currency": "USD",
+    "min": 180000,
+    "max": 220000
+  }
+}

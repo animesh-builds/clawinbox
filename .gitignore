@@ -2,6 +2,7 @@
 .env
 .env.local
 .env.*
+!.env.example
 
 # Config files with personal information
 config/career-profile.json
@@ -9,6 +10,11 @@ config/resume.md
 
 # Dependencies
 node_modules/
+
+# WhatsApp Web session / cache (whatsapp-web.js)
+.wwebjs_auth/
+.wwebjs_cache/
+whatsapp-qr.png
 
 # Build output
 dist/
